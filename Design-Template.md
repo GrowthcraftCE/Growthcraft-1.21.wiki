@@ -7,6 +7,7 @@
 * **Status:** (Planned | In Development | Completed | Deprecated)
 * **Related Features:** `[Link to related features or issues]`
 * **In-Game Documentation:** [Chapter Heading](https://github.com/GrowthcraftCE/Growthcraft-1.21/issues)
+* **Support:** [GitHub Issue Tracker](https://github.com/GrowthcraftCE/Growthcraft-1.21/issues)
 
 ---
 
