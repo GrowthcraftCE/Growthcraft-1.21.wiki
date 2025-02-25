@@ -1,10 +1,9 @@
 # Growthcraft Mod - Design Documentation
 
 ## Overview
-* **Feature Type:** (Block | Item | Recipe | Fluid | Entity | Mechanic | Other)
+* **Type:** (Block | Item | Recipe | Fluid | Entity | Mechanic | Other)
 * **Name:** `<Feature Name>`
 * **Version Introduced:** `Minecraft 1.21`
-* **Author:** `@YourGitHubUsername`
 * **Status:** (Planned | In Development | Completed | Deprecated)
 * **Related Features:** `[Link to related features or issues]`
 
@@ -67,6 +66,6 @@ How does this feature interact with:
 ---
 
 ## Resources
-- [GitHub Issue Tracker](<link>)
-- [Pull Request](<link>)
-- [Relevant Wiki Pages](<link>)
+- [GitHub Issue Tracker](https://github.com/GrowthcraftCE/Growthcraft-1.21/issues)
+- [Pull Request](https://github.com/GrowthcraftCE/Growthcraft-1.21/pulls)
+
