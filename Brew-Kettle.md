@@ -2,7 +2,7 @@
 
 ## Overview
 * **Type:** Block
-* **Name:** `brew_kettle`
+* **Name:** `Brew Kettle`
 * **Version Introduced:** `Minecraft 1.21`
 * **Status:** (Planned | In Development | Completed | Deprecated)
 * **Related Features:** `[Link to related features or issues]`
