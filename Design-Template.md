@@ -6,10 +6,17 @@
 * **Version Introduced:** `Minecraft 1.21`
 * **Status:** (Planned | In Development | Completed | Deprecated)
 * **Related Features:** `[Link to related features or issues]`
+* **In-Game Documentation:** [Chapter Heading](https://github.com/GrowthcraftCE/Growthcraft-1.21/issues)
 
 ---
 
 ## Purpose & Intent
+Describe the motivation behind this feature.  
+What problem does it solve? How does it enhance gameplay?  
+
+---
+
+## In-Game Usage
 Describe the motivation behind this feature.  
 What problem does it solve? How does it enhance gameplay?  
 
