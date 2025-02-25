@@ -43,6 +43,11 @@ How does this feature interact with:
 - Vanilla Minecraft features  
 - Environmental conditions  
 
+### 5. Configurable Settings
+What are the relevant configuration options for this feature:  
+- Worldgen
+- Processing time
+
 ---
 
 ## Visual & Audio Design
