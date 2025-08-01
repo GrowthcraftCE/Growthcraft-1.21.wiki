@@ -1,8 +1,6 @@
-
 # Simple Machines
 
 ## Brew Kettle
-
 Input - 1 Tank with 1 Item
 Output - 1 Tank with 1 Item
 
