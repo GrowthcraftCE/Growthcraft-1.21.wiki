@@ -1,33 +1,21 @@
-# Simple Machines
+## Growthcraft (Core)
 
-## Brew Kettle
-Input - 1 Tank with 1 Item
-Output - 1 Tank with 1 Item
+### Blocks
+- [ ] Rope Fence Block
+- [ ] Rope Block
+- [ ] Salt Block
+- [ ] Salt Ore (Overworld, Deepslate, Nether, The End Variants)
 
-## Mixing Vat
+### Items
+- [ ] Rope
+- [ ] Salt
 
-## Fruit Press
+### World Generation
+- [ ] Salt Ore (with configuration)
 
-## Cheese Press
+## Growthcraft Cellar
 
-## Pancheon
+## Growthcraft Milk
 
-## Culture Jar
-
-## Fermentation Barrel
-
-## Roaster
-
-## Churn
-
-## Bee Box
-
-# Items
-
-# Crops
-
-# Recipes
-
-# Tags
-
+## Growthcraft Apiary
 
